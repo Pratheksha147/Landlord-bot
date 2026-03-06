@@ -1,0 +1,4 @@
+groq
+easyocr
+opencv-python
+pillow
